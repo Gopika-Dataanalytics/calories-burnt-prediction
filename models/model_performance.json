@@ -1,0 +1,25 @@
+{
+    "best_model": "Linear Regression",
+    "performance": {
+        "Linear Regression": {
+            "MAE": 0.7188,
+            "RMSE": 0.8891,
+            "R2": 0.9998
+        },
+        "Decision Tree": {
+            "MAE": 3.9116,
+            "RMSE": 13.5948,
+            "R2": 0.9583
+        },
+        "Random Forest": {
+            "MAE": 4.1088,
+            "RMSE": 6.4,
+            "R2": 0.9908
+        },
+        "XGBoost": {
+            "MAE": 5.256,
+            "RMSE": 13.215,
+            "R2": 0.9606
+        }
+    }
+}

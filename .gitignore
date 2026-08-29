@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+data/FitZone_Report_8.docx
+data/Prescription_09.pdf
+data/report.docx
